@@ -1,0 +1,1 @@
+https://github.com/RazazR/accessibility-cookie.wiki.git
